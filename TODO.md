@@ -10,7 +10,7 @@
 > - **KHÔNG xóa mục `pending` mà chưa làm.** Nếu không định làm nữa → mark `❌ Bỏ qua` + lý do.
 > - Cập nhật `Cập nhật lần cuối:` ở đầu file mỗi khi thay đổi.
 
-**Cập nhật lần cuối:** 2026-09-17 23:45 (chọn phương án gần nhất cho Câu 37 đề giữa kỳ Quản trị chất lượng)
+**Cập nhật lần cuối:** 2026-10-26 (review độc lập solution Chương 5-8 Quản trị chất lượng)
 
 ---
 
@@ -141,6 +141,22 @@
 
 ## 💡 Việc khác — Ý tưởng/đề xuất
 
+- **[T-20261026-01]** — pending — **Ưu tiên**: TRUNG BÌNH
+  - **Mô tả**: Review độc lập vòng 2 các solution Chương 5-8 môn Quản trị chất lượng cho thấy đáp án Chương 5, 6 và 8 khớp bài giảng; 19 đáp án đã chọn của Chương 7 cũng khớp. Tuy nhiên, cả bốn file đều bị verdict REVISE vì phân tích phương án và lưu ý lặp boilerplate. Chương 7 Câu 5 tiếp tục không có đáp án A/B/C/D duy nhất theo bài giảng.
+  - **Kết quả audit thủ công**:
+    - Chương 5: 69 câu loại trừ chung; 23 lưu ý nhưng chỉ 2 nội dung khác nhau.
+    - Chương 6: 60 câu loại trừ chung; 20 lưu ý nhưng chỉ 4 nội dung khác nhau.
+    - Chương 7: 57 câu loại trừ chung; 20 lưu ý nhưng chỉ 2 nội dung khác nhau; Câu 5 chưa có đáp án duy nhất.
+    - Chương 8: 60 câu loại trừ chung; 20 lưu ý cùng một nội dung.
+  - **Hành động cụ thể**:
+    1. Rewrite cả bốn solution theo format MCQ compact: mỗi phương án phải có lý do gắn với nội dung riêng của câu; thay lưu ý lặp bằng lưu ý học thuật thực chất.
+    2. Giữ nguyên các đáp án đã được đối chiếu; riêng Chương 7 Câu 5 để trạng thái chưa có đáp án duy nhất cho đến khi có đáp án chính thức hoặc xác nhận của giảng viên.
+    3. Với Chương 8, ghi rõ các nội dung về cơ quan nhà nước/pháp luật là “theo bài giảng” nếu chưa kiểm chứng hiệu lực pháp lý hiện hành.
+    4. Chạy lại audit MCQ và review vòng 3 sau khi rewrite.
+  - **File liên quan**:
+    - `subjects/Quản trị chất lượng/solutions/quan-tri-chat-luong-chuong-{5,6,7,8}_solution.md`
+    - `subjects/Quản trị chất lượng/solutions/quan-tri-chat-luong-chuong-{5,6,7,8}_review.md`
+
 - **[T-20260917-01]** — pending — **Ưu tiên**: TRUNG BÌNH
   - **Mô tả**: Review vòng 1 file `exam-in-middle-term_solution.md` môn Quản trị chất lượng đạt 6,7/10, verdict REVISE. ✅ Ngày 2026-09-17 đã sửa 4 đáp án sai: Câu 7 thành B, Câu 18 thành D, Câu 27 thành A, Câu 35 thành A; đồng thời sửa giải thích và đặt `review_round: 1`. Phần còn lại là chuẩn hóa cấu trúc: audit MCQ vẫn fail vì file chưa có per-question/per-option, chỉ có 10 cite-line và không có lưu ý riêng.
   - **Hành động cụ thể**:
@@ -153,12 +169,13 @@
     - `subjects/Quản trị chất lượng/solutions/exam-in-middle-term_review.md`
     - `subjects/Quản trị chất lượng/exercises/md/Exam in middle term.md`
 
-- **[T-20260914-01]** — pending — **Ưu tiên**: THẤP
-  - **Mô tả**: Khi giải toàn bộ đề `Quản trị chất lượng`, phát hiện 2 câu trắc nghiệm không có đáp án A/B/C/D duy nhất theo bài giảng hiện có.
+- **[T-20260914-01]** — pending — **Ưu tiên**: TRUNG BÌNH
+  - **Mô tả**: Khi giải toàn bộ đề `Quản trị chất lượng`, phát hiện 2 câu trắc nghiệm không có đáp án A/B/C/D duy nhất theo bài giảng hiện có. Câu 3 Chương 4 chọn B là đúng. Ngày 2026-10-26 đã rewrite toàn bộ solution Chương 4 theo rule MCQ, xóa 66 dòng loại trừ boilerplate và 22 lưu ý trùng nhau; audit PASS và review vòng 3 đạt 9,2/10 PASS.
   - **Hành động cụ thể**:
     1. Xác minh với PDF/nguồn đề gốc hoặc giảng viên: Chương 4 Câu 20, vì bài giảng phân loại phiếu kiểm tra thành "ghi chép" và "xác nhận" nhưng đề không có phương án ghép đúng cặp này.
     2. Xác minh Chương 7 Câu 5, vì các yếu tố trong cả bốn phương án đều có thể ảnh hưởng tới chương trình/phạm vi đánh giá theo bài giảng.
     3. Nếu nhận được đáp án chính thức, cập nhật `quan-tri-chat-luong-chuong-4_solution.md`, `quan-tri-chat-luong-chuong-7_solution.md` và review tương ứng.
+    4. ✅ Đã rewrite `quan-tri-chat-luong-chuong-4_solution.md` theo rule MCQ compact, audit PASS và review vòng 3 PASS. Câu 20 ghi **B*** là phương án gần nhất nếu buộc chọn, nhưng vẫn giữ cặp thuật ngữ chuẩn “ghi chép và xác nhận” trong cảnh báo.
   - **File liên quan**:
     - `subjects/Quản trị chất lượng/solutions/quan-tri-chat-luong-chuong-4_solution.md`
     - `subjects/Quản trị chất lượng/solutions/quan-tri-chat-luong-chuong-7_solution.md`
