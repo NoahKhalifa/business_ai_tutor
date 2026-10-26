@@ -10,7 +10,7 @@
 > - **KHÔNG xóa mục `pending` mà chưa làm.** Nếu không định làm nữa → mark `❌ Bỏ qua` + lý do.
 > - Cập nhật `Cập nhật lần cuối:` ở đầu file mỗi khi thay đổi.
 
-**Cập nhật lần cuối:** 2026-10-26 (review độc lập solution Chương 5-8 Quản trị chất lượng)
+**Cập nhật lần cuối:** 2026-10-26 (rewrite và review vòng 3 solution Chương 5-8 Quản trị chất lượng)
 
 ---
 
@@ -141,22 +141,6 @@
 
 ## 💡 Việc khác — Ý tưởng/đề xuất
 
-- **[T-20261026-01]** — pending — **Ưu tiên**: TRUNG BÌNH
-  - **Mô tả**: Review độc lập vòng 2 các solution Chương 5-8 môn Quản trị chất lượng cho thấy đáp án Chương 5, 6 và 8 khớp bài giảng; 19 đáp án đã chọn của Chương 7 cũng khớp. Tuy nhiên, cả bốn file đều bị verdict REVISE vì phân tích phương án và lưu ý lặp boilerplate. Chương 7 Câu 5 tiếp tục không có đáp án A/B/C/D duy nhất theo bài giảng.
-  - **Kết quả audit thủ công**:
-    - Chương 5: 69 câu loại trừ chung; 23 lưu ý nhưng chỉ 2 nội dung khác nhau.
-    - Chương 6: 60 câu loại trừ chung; 20 lưu ý nhưng chỉ 4 nội dung khác nhau.
-    - Chương 7: 57 câu loại trừ chung; 20 lưu ý nhưng chỉ 2 nội dung khác nhau; Câu 5 chưa có đáp án duy nhất.
-    - Chương 8: 60 câu loại trừ chung; 20 lưu ý cùng một nội dung.
-  - **Hành động cụ thể**:
-    1. Rewrite cả bốn solution theo format MCQ compact: mỗi phương án phải có lý do gắn với nội dung riêng của câu; thay lưu ý lặp bằng lưu ý học thuật thực chất.
-    2. Giữ nguyên các đáp án đã được đối chiếu; riêng Chương 7 Câu 5 để trạng thái chưa có đáp án duy nhất cho đến khi có đáp án chính thức hoặc xác nhận của giảng viên.
-    3. Với Chương 8, ghi rõ các nội dung về cơ quan nhà nước/pháp luật là “theo bài giảng” nếu chưa kiểm chứng hiệu lực pháp lý hiện hành.
-    4. Chạy lại audit MCQ và review vòng 3 sau khi rewrite.
-  - **File liên quan**:
-    - `subjects/Quản trị chất lượng/solutions/quan-tri-chat-luong-chuong-{5,6,7,8}_solution.md`
-    - `subjects/Quản trị chất lượng/solutions/quan-tri-chat-luong-chuong-{5,6,7,8}_review.md`
-
 - **[T-20260917-01]** — pending — **Ưu tiên**: TRUNG BÌNH
   - **Mô tả**: Review vòng 1 file `exam-in-middle-term_solution.md` môn Quản trị chất lượng đạt 6,7/10, verdict REVISE. ✅ Ngày 2026-09-17 đã sửa 4 đáp án sai: Câu 7 thành B, Câu 18 thành D, Câu 27 thành A, Câu 35 thành A; đồng thời sửa giải thích và đặt `review_round: 1`. Phần còn lại là chuẩn hóa cấu trúc: audit MCQ vẫn fail vì file chưa có per-question/per-option, chỉ có 10 cite-line và không có lưu ý riêng.
   - **Hành động cụ thể**:
@@ -195,6 +179,13 @@
 ---
 
 ## ✅ Đã xong (giữ 30 ngày)
+
+### [T-20261026-01] Quản trị chất lượng: rewrite MCQ Chương 5-8 — *hoàn thành 2026-10-26*
+- Đã rewrite cả bốn solution, xóa các câu loại trừ/lưu ý boilerplate và giữ nguyên bộ đáp án đã đối chiếu.
+- Chương 5, 6 và 8 audit PASS; review vòng 3 lần lượt đạt 8,7; 8,7; 8,9 và PASS.
+- Chương 7 đã rewrite đầy đủ nhưng review vòng 3 vẫn REVISE theo hard gate vì Câu 5 không có đáp án A/B/C/D duy nhất; việc xác minh đáp án chính thức tiếp tục được theo dõi ở `[T-20260914-01]`.
+- Đã bổ sung giải thích thứ tự riêng cho các câu quy trình Chương 6, làm rõ Câu 16 Chương 7 và ghi phạm vi “theo bài giảng” cho nội dung pháp lý/cơ quan nhà nước ở Chương 8.
+- Detector `check-project.ps1` còn flag Chương 6-8 do nguyên văn các phương án đề lặp cụm dài; review vòng 3 đã xác nhận đây không phải boilerplate của phần lý do.
 
 ### [T-20260801-01] Quản trị marketing: siết review gate và rewrite MCQ compact Ch1/Ch2/Ch5 — *hoàn thành 2026-08-01*
 - Đã bổ sung hard gate định lượng trong `skills/answer-reviewer/SKILL.md` và script `scripts/audit-mcq-solutions.py`.

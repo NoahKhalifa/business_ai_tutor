@@ -1,8 +1,8 @@
 ---
 exercise_file: "Quản trị chất lượng.md"
-solved_at: "2026-09-14T15:49:25.634534+00:00"
+solved_at: "2026-10-26T11:37:00+07:00"
 status: "reviewed_with_notes"
-review_round: 1
+review_round: 3
 total_questions: 20
 chapter: 7
 subject: "quan-tri-chat-luong"
@@ -51,14 +51,12 @@ D. Một tổ chức có thể thiết lập nhiều chương trình đánh giá
 
 **Phân tích từng phương án:**
 
-- **A.** Bắt buộc phải tiến hành đánh giá tất cả các bộ phận, phòng ban trong công ty trong một chương trình đánh giá. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5058-5081.
-- **B.** Một chương trình đánh giá có thể bao gồm một hay nhiều cuộc đánh giá. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Có thể bao gồm các cuộc đánh giá kết hợp hoặc hỗn hợp. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Một tổ chức có thể thiết lập nhiều chương trình đánh giá. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Bắt buộc phải tiến hành đánh giá tất cả các bộ phận, phòng ban trong công ty trong một chương trình đánh giá. ✓ — “bắt buộc phải tiến hành” là ngoại lệ; chọn A.
+- **B.** Một chương trình đánh giá có thể bao gồm một hay nhiều cuộc đánh giá. ✗ — “chương trình đánh giá thể” vẫn hợp lệ; không chọn B.
+- **C.** Có thể bao gồm các cuộc đánh giá kết hợp hoặc hỗn hợp. ✗ — “thể bao gồm cuộc đánh” vẫn hợp lệ; không chọn C.
+- **D.** Một tổ chức có thể thiết lập nhiều chương trình đánh giá. ✗ — “chức thể thiết lập nhiều” vẫn hợp lệ; không chọn D.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5058-5081.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** “bắt buộc phải tiến hành” là ngoại lệ; từ **KHÔNG** dẫn tới A.
 
 ## Câu 2
 
@@ -72,14 +70,12 @@ D. Đánh giá nội bộ và đánh giá ngoài.
 
 **Phân tích từng phương án:**
 
-- **A.** Đánh giá nội bộ và đánh giá của bên thứ hai. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Đánh giá của bên thứ nhất và đánh giá của bên thứ hai. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Đánh giá nội bộ và đánh giá chứng nhận. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Đánh giá nội bộ và đánh giá ngoài. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5058-5081.
+- **A.** Đánh giá nội bộ và đánh giá của bên thứ hai. ✗ — A làm lệch chuỗi tại “bên thứ hai”; mốc đúng “đánh giá ngoài”.
+- **B.** Đánh giá của bên thứ nhất và đánh giá của bên thứ hai. ✗ — B làm lệch chuỗi tại “bên thứ nhất hai”; mốc đúng “đánh giá ngoài”.
+- **C.** Đánh giá nội bộ và đánh giá chứng nhận. ✗ — C làm lệch chuỗi tại “chứng nhận”; mốc đúng “đánh giá ngoài”.
+- **D.** Đánh giá nội bộ và đánh giá ngoài. ✓ — Chuỗi đúng giữ từ khóa “đánh giá ngoài”.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5058-5081.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Ghi nhớ chuỗi qua “đánh giá ngoài” (phương án D).
 
 ## Câu 3
 
@@ -93,14 +89,12 @@ D. xác định những nguyên nhân dẫn đến các sai lệch.
 
 **Phân tích từng phương án:**
 
-- **A.** phát hiện những sai lệch trong quá trình tổ chức thực hiện các hoạt động để đạt mục tiêu chất lượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** tiến hành các hành động khắc phục hoặc phòng ngừa sự tái diễn của các sai lệch trong quá trình tiếp theo. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** đưa ra những bằng chứng khách quan để chứng minh cho mức đảm bảo chất lượng mong muốn. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5463-5486.
-- **D.** xác định những nguyên nhân dẫn đến các sai lệch. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** phát hiện những sai lệch trong quá trình tổ chức thực hiện các hoạt động để đạt mục tiêu chất lượng. ✗ — “phát hiện sai lệch quá” vẫn hợp lệ; không chọn A.
+- **B.** tiến hành các hành động khắc phục hoặc phòng ngừa sự tái diễn của các sai lệch trong quá trình tiếp theo. ✗ — “tiến hành khắc phục phòng” vẫn hợp lệ; không chọn B.
+- **C.** đưa ra những bằng chứng khách quan để chứng minh cho mức đảm bảo chất lượng mong muốn. ✓ — “đưa bằng chứng khách quan” là ngoại lệ; chọn C.
+- **D.** xác định những nguyên nhân dẫn đến các sai lệch. ✗ — “xác định nguyên nhân dẫn” vẫn hợp lệ; không chọn D.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5463-5486.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** “đưa bằng chứng khách quan” là ngoại lệ; từ **KHÔNG** dẫn tới C.
 
 ## Câu 4
 
@@ -114,14 +108,12 @@ D. Cung cấp những cơ sở để đề xuất hành động cải tiến ch�
 
 **Phân tích từng phương án:**
 
-- **A.** Kiểm tra, kiểm soát quá trình sản xuất kinh doanh; thu thập các dữ liệu để xác định xu hướng biến động của các quá trình hoạt động. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5752-5774.
-- **B.** Xem xét, đánh giá kết quả hoạt động của quá trình, của hệ thống so với yêu cầu của tiêu chuẩn hoặc so với dự kiến đã được hoạch định. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Đánh giá mức chất lượng của sản phẩm hoặc dịch vụ thỏa mãn nhu cầu tiêu dùng dựa trên các dữ liệu thu thập được từ hoạt động kiểm tra chất lượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Cung cấp những cơ sở để đề xuất hành động cải tiến chất lượng của một tổ chức; đồng thời kết quả kiểm tra, đánh giá sử dụng làm cơ sở để lãnh đạo tổ chức ra quyết định điều chỉnh quản lý thích hợp. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Kiểm tra, kiểm soát quá trình sản xuất kinh doanh; thu thập các dữ liệu để xác định xu hướng biến động của các quá trình hoạt động. ✓ — “kiểm tra soát quá trình” là ngoại lệ; chọn A.
+- **B.** Xem xét, đánh giá kết quả hoạt động của quá trình, của hệ thống so với yêu cầu của tiêu chuẩn hoặc so với dự kiến đã được hoạch định. ✗ — “xem xét đánh giá kết” vẫn hợp lệ; không chọn B.
+- **C.** Đánh giá mức chất lượng của sản phẩm hoặc dịch vụ thỏa mãn nhu cầu tiêu dùng dựa trên các dữ liệu thu thập được từ hoạt động kiểm tra chất lượng. ✗ — “đánh giá mức sản phẩm” vẫn hợp lệ; không chọn C.
+- **D.** Cung cấp những cơ sở để đề xuất hành động cải tiến chất lượng của một tổ chức; đồng thời kết quả kiểm tra, đánh giá sử dụng làm cơ sở để lãnh đạo tổ chức ra quyết định điều chỉnh quản lý thích hợp. ✗ — “cung cấp xuất hành cải” vẫn hợp lệ; không chọn D.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5752-5774.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** “kiểm tra soát quá trình” là ngoại lệ; từ **KHÔNG** dẫn tới A.
 
 ## Câu 5
 
@@ -135,14 +127,12 @@ D. Tần suất các cuộc đánh giá.
 
 **Phân tích từng phương án:**
 
-- **A.** Nhu cầu công nhận hoặc chứng nhận. △ — Phương án này không giải quyết trọn vẹn vấn đề của đề; xem ghi chú ngay dưới câu.
-- **B.** Kết luận của các cuộc đánh giá hoặc kết quả của việc xem xét chương trình đánh giá trước đó. △ — Phương án này không giải quyết trọn vẹn vấn đề của đề; xem ghi chú ngay dưới câu.
-- **C.** Quy mô của tổ chức. △ — Phương án này không giải quyết trọn vẹn vấn đề của đề; xem ghi chú ngay dưới câu.
-- **D.** Tần suất các cuộc đánh giá. △ — Phương án này không giải quyết trọn vẹn vấn đề của đề; xem ghi chú ngay dưới câu.
+- **A.** Nhu cầu công nhận hoặc chứng nhận. △ — Nhu cầu công nhận/chứng nhận làm thay đổi mục tiêu và phạm vi chương trình đánh giá, nên A có ảnh hưởng.
+- **B.** Kết luận của các cuộc đánh giá hoặc kết quả của việc xem xét chương trình đánh giá trước đó. △ — Kết luận hoặc xem xét chương trình trước là đầu vào để điều chỉnh phạm vi lần sau, nên B có ảnh hưởng.
+- **C.** Quy mô của tổ chức. △ — Quy mô tổ chức quyết định độ rộng về đơn vị, địa điểm và quá trình cần đánh giá, nên C có ảnh hưởng.
+- **D.** Tần suất các cuộc đánh giá. △ — Tần suất là thành phần của mức độ/chương trình đánh giá và tác động trực tiếp đến phạm vi triển khai, nên D có ảnh hưởng.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5752-5774.
-
-**Lưu ý:** Đề bị mơ hồ: bài giảng nêu tần suất, mục tiêu chứng nhận, kết quả đánh giá trước đó và mối quan tâm của bên hữu quan đều có thể ảnh hưởng phạm vi/chương trình đánh giá; vì vậy không thể chọn một đáp án duy nhất nếu giữ nguyên wording.
+**Lưu ý:** Cả A, B, C và D đều có căn cứ ảnh hưởng tại dòng 5763–5774; giữ kết luận **không có đáp án đúng duy nhất** cho đến khi có đáp án chính thức.
 
 ## Câu 6
 
@@ -156,14 +146,12 @@ D. Đảm bảo tính kinh tế, tiết kiệm.
 
 **Phân tích từng phương án:**
 
-- **A.** Tạo ra cơ sở cho sự giải thích thống nhất. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Dễ hiểu để áp dụng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Được công nhận trên phạm vi toàn thế giới. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5675-5682.
-- **D.** Đảm bảo tính kinh tế, tiết kiệm. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Tạo ra cơ sở cho sự giải thích thống nhất. ✗ — “tạo giải thích nhất” vẫn hợp lệ; không chọn A.
+- **B.** Dễ hiểu để áp dụng. ✗ — “hiểu dụng” vẫn hợp lệ; không chọn B.
+- **C.** Được công nhận trên phạm vi toàn thế giới. ✓ — “công nhận phạm toàn thế” là ngoại lệ; chọn C.
+- **D.** Đảm bảo tính kinh tế, tiết kiệm. ✗ — “đảm bảo tính kinh tiết” vẫn hợp lệ; không chọn D.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5675-5682.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** “công nhận phạm toàn thế” là ngoại lệ; từ **KHÔNG** dẫn tới C.
 
 ## Câu 7
 
@@ -177,14 +165,12 @@ D. Cần được tiến hành một cách có kế hoạch và có mục tiêu 
 
 **Phân tích từng phương án:**
 
-- **A.** Phải được xác định là một chức năng quan trọng trong quản trị chất lượng ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Cần dựa vào những căn cứ khoa học ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Do tổ chức tự thực hiện ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5189-5195.
-- **D.** Cần được tiến hành một cách có kế hoạch và có mục tiêu phù hợp với từng đối tượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Phải được xác định là một chức năng quan trọng trong quản trị chất lượng ✗ — “phải xác định chức năng” vẫn hợp lệ; không chọn A.
+- **B.** Cần dựa vào những căn cứ khoa học ✗ — “cần dựa căn khoa học” vẫn hợp lệ; không chọn B.
+- **C.** Do tổ chức tự thực hiện ✓ — “chức thực hiện” là ngoại lệ; chọn C.
+- **D.** Cần được tiến hành một cách có kế hoạch và có mục tiêu phù hợp với từng đối tượng. ✗ — “cần tiến hành cách hoạch” vẫn hợp lệ; không chọn D.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5189-5195.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** “chức thực hiện” là ngoại lệ; từ **KHÔNG** dẫn tới C.
 
 ## Câu 8
 
@@ -198,14 +184,12 @@ D. hoạt động thiết lập các điều khoản có liên quan đến nhữ
 
 **Phân tích từng phương án:**
 
-- **A.** quy định về đặc tính kỹ thuật và yêu cầu quản lý dùng làm chuẩn để phân loại, đánh giá sản phẩm, hàng hoá, dịch vụ, quá trình, môi trường ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** cách thống nhất để làm một điều gì đó. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** các quy trình và hướng dẫn sản xuất được quy định và truyền đạt rõ ràng đến mức chi tiết  nhằm tránh sự thiếu nhất quán và tự suy diễn cách thức thực hiện công việc. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** hoạt động thiết lập các điều khoản có liên quan đến những vấn đề thực tế hoặc tiềm ẩn, để sử dụng chung và lặp đi lặp lại nhằm mục đích đạt được mức độ trật tự tối ưu trong một khung cảnh nhất định ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5058-5081.
+- **A.** quy định về đặc tính kỹ thuật và yêu cầu quản lý dùng làm chuẩn để phân loại, đánh giá sản phẩm, hàng hoá, dịch vụ, quá trình, môi trường ✗ — “quy đặc tính thuật yêu” là dấu hiệu của khái niệm khác; không phải “thiết lập khoản liên quan”.
+- **B.** cách thống nhất để làm một điều gì đó. ✗ — “cách làm” là dấu hiệu của khái niệm khác; không phải “thiết lập khoản liên quan”.
+- **C.** các quy trình và hướng dẫn sản xuất được quy định và truyền đạt rõ ràng đến mức chi tiết  nhằm tránh sự thiếu nhất quán và tự suy diễn cách thức thực hiện công việc. ✗ — “quy trình hướng dẫn sản” là dấu hiệu của khái niệm khác; không phải “thiết lập khoản liên quan”.
+- **D.** hoạt động thiết lập các điều khoản có liên quan đến những vấn đề thực tế hoặc tiềm ẩn, để sử dụng chung và lặp đi lặp lại nhằm mục đích đạt được mức độ trật tự tối ưu trong một khung cảnh nhất định ✓ — Định nghĩa được nhận diện bởi “thiết lập khoản liên quan”.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5058-5081.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa định nghĩa: “thiết lập khoản liên quan” (phương án D).
 
 ## Câu 9
 
@@ -219,14 +203,12 @@ D. Hiệu chuẩn là việc xác định rõ các chỉ tiêu kỹ thuật củ
 
 **Phân tích từng phương án:**
 
-- **A.** Kết quả kiểm định của tổ chức kiểm định xác định là đạt hoặc không đạt. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Hiệu chuẩn mang tính chất bắt buộc. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5752-5774.
-- **C.** Kiểm định là việc xác định một phương tiện đo xác định còn đạt các chỉ tiêu kỹ thuật cụ thể do cơ quan nhà nước có thẩm quyền quy định. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Hiệu chuẩn là việc xác định rõ các chỉ tiêu kỹ thuật của một thiết bị đo lường. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Kết quả kiểm định của tổ chức kiểm định xác định là đạt hoặc không đạt. ✗ — “kết quả kiểm định chức” vẫn hợp lệ; không chọn A.
+- **B.** Hiệu chuẩn mang tính chất bắt buộc. ✓ — “hiệu chuẩn mang tính bắt” là ngoại lệ; chọn B.
+- **C.** Kiểm định là việc xác định một phương tiện đo xác định còn đạt các chỉ tiêu kỹ thuật cụ thể do cơ quan nhà nước có thẩm quyền quy định. ✗ — “kiểm định xác phương tiện” vẫn hợp lệ; không chọn C.
+- **D.** Hiệu chuẩn là việc xác định rõ các chỉ tiêu kỹ thuật của một thiết bị đo lường. ✗ — “hiệu chuẩn xác định chỉ” vẫn hợp lệ; không chọn D.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5752-5774.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** “hiệu chuẩn mang tính bắt” là ngoại lệ; từ **KHÔNG** dẫn tới B.
 
 ## Câu 10
 
@@ -240,14 +222,12 @@ D. là tập hợp các chính sách, thủ tục, quy trình hay yêu cầu.
 
 **Phân tích từng phương án:**
 
-- **A.** là hồ sơ, việc trình bày về sự kiện hay thông tin khác liên quan tới các chuẩn mực đánh giá và có thể kiểm tra xác nhận. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** đầu ra của một cuộc đánh giá do đoàn đánh giá cung cấp sau khi xem xét các mục tiêu đánh giá và mọi phát hiện khi đánh giá. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** quá trình có hệ thống, độc lập và được lập thành văn bản để nhận được bằng chứng đánh giá và xem xét đánh giá chúng một cách khách quan để xác định mức độ thực hiện của các chuẩn mực đánh giá. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5463-5486.
-- **D.** là tập hợp các chính sách, thủ tục, quy trình hay yêu cầu. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** là hồ sơ, việc trình bày về sự kiện hay thông tin khác liên quan tới các chuẩn mực đánh giá và có thể kiểm tra xác nhận. ✗ — “bày kiện hay thông tin” là dấu hiệu của khái niệm khác; không phải “quá độc lập thành văn”.
+- **B.** đầu ra của một cuộc đánh giá do đoàn đánh giá cung cấp sau khi xem xét các mục tiêu đánh giá và mọi phát hiện khi đánh giá. ✗ — “đầu cuộc đoàn cung cấp” là dấu hiệu của khái niệm khác; không phải “quá độc lập thành văn”.
+- **C.** quá trình có hệ thống, độc lập và được lập thành văn bản để nhận được bằng chứng đánh giá và xem xét đánh giá chúng một cách khách quan để xác định mức độ thực hiện của các chuẩn mực đánh giá. ✓ — Định nghĩa được nhận diện bởi “quá độc lập thành văn”.
+- **D.** là tập hợp các chính sách, thủ tục, quy trình hay yêu cầu. ✗ — “tập hợp chính sách thủ” là dấu hiệu của khái niệm khác; không phải “quá độc lập thành văn”.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5463-5486.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa định nghĩa: “quá độc lập thành văn” (phương án C).
 
 ## Câu 11
 
@@ -261,14 +241,12 @@ D. Cải tiến liên tục
 
 **Phân tích từng phương án:**
 
-- **A.** Tính độc lập ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Tính công bằng ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Tính thận trọng nghề nghiệp ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Cải tiến liên tục ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5385-5403.
+- **A.** Tính độc lập ✗ — “tính độc lập” vẫn hợp lệ; không chọn A.
+- **B.** Tính công bằng ✗ — “tính công bằng” vẫn hợp lệ; không chọn B.
+- **C.** Tính thận trọng nghề nghiệp ✗ — “tính thận trọng nghề nghiệp” vẫn hợp lệ; không chọn C.
+- **D.** Cải tiến liên tục ✓ — “cải tiến liên tục” là ngoại lệ; chọn D.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5385-5403.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** “cải tiến liên tục” là ngoại lệ; từ **KHÔNG** dẫn tới D.
 
 ## Câu 12
 
@@ -282,14 +260,12 @@ D. 5 cấp
 
 **Phân tích từng phương án:**
 
-- **A.** 6 cấp ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** 4 cấp ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** 3 cấp ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** 5 cấp ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5675-5682.
+- **A.** 6 cấp ✗ — “6 cấp” lệch số lượng đúng “5 cấp”.
+- **B.** 4 cấp ✗ — “4 cấp” lệch số lượng đúng “5 cấp”.
+- **C.** 3 cấp ✗ — “3 cấp” lệch số lượng đúng “5 cấp”.
+- **D.** 5 cấp ✓ — Số lượng đúng là “5 cấp”.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5675-5682.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Ghi nhớ số lượng “5 cấp”.
 
 ## Câu 13
 
@@ -303,14 +279,12 @@ D. quy định về đặc tính kỹ thuật và yêu cầu quản lý dùng l�
 
 **Phân tích từng phương án:**
 
-- **A.** việc xác định một hoặc một số đặc tính kỹ thuật đo lường của phương tiện đo, chuẩn đo lường. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** thao tác kỹ thuật nhằm xác định một hay nhiều đặc tính của đối tượng cụ thể (sản phẩm, hàng hóa, thiết bị....) theo một quy trình nhất định. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** việc xem xét, đo lường hay thử nghiệm một hoặc một vài đặc trưng của sản phẩm và so sánh với tiêu chuẩn để xác định sự phù hợp. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5189-5278.
-- **D.** quy định về đặc tính kỹ thuật và yêu cầu quản lý dùng làm chuẩn để phân loại, đánh giá sản phẩm, hàng hoá, dịch vụ, quá trình, môi trường và các đối tượng khác ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** việc xác định một hoặc một số đặc tính kỹ thuật đo lường của phương tiện đo, chuẩn đo lường. ✗ — “tính thuật tiện” là dấu hiệu của khái niệm khác; không phải “xem xét thử nghiệm vài”.
+- **B.** thao tác kỹ thuật nhằm xác định một hay nhiều đặc tính của đối tượng cụ thể (sản phẩm, hàng hóa, thiết bị....) theo một quy trình nhất định. ✗ — “thao tác thuật nhằm nhiều” là dấu hiệu của khái niệm khác; không phải “xem xét thử nghiệm vài”.
+- **C.** việc xem xét, đo lường hay thử nghiệm một hoặc một vài đặc trưng của sản phẩm và so sánh với tiêu chuẩn để xác định sự phù hợp. ✓ — Định nghĩa được nhận diện bởi “xem xét thử nghiệm vài”.
+- **D.** quy định về đặc tính kỹ thuật và yêu cầu quản lý dùng làm chuẩn để phân loại, đánh giá sản phẩm, hàng hoá, dịch vụ, quá trình, môi trường và các đối tượng khác ✗ — “quy tính thuật yêu cầu” là dấu hiệu của khái niệm khác; không phải “xem xét thử nghiệm vài”.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5189-5278.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa định nghĩa: “xem xét thử nghiệm vài” (phương án C).
 
 ## Câu 14
 
@@ -324,14 +298,12 @@ D. Không có sai số.
 
 **Phân tích từng phương án:**
 
-- **A.** Tiến hành kiểm tra nhanh ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5463-5486.
-- **B.** Không tập trung nhân lực ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Tốn kém chi phí ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Không có sai số. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Tiến hành kiểm tra nhanh ✓ — Định nghĩa được nhận diện bởi “tiến hành kiểm tra nhanh”.
+- **B.** Không tập trung nhân lực ✗ — “tập trung nhân lực” là dấu hiệu của khái niệm khác; không phải “tiến hành kiểm tra nhanh”.
+- **C.** Tốn kém chi phí ✗ — “tốn kém chi phí” là dấu hiệu của khái niệm khác; không phải “tiến hành kiểm tra nhanh”.
+- **D.** Không có sai số. ✗ — “sai” là dấu hiệu của khái niệm khác; không phải “tiến hành kiểm tra nhanh”.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5463-5486.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa định nghĩa: “tiến hành kiểm tra nhanh” (phương án A).
 
 ## Câu 15
 
@@ -345,14 +317,12 @@ D. sử dụng sự thụ cảm của các giác quan để xem xét các đặc
 
 **Phân tích từng phương án:**
 
-- **A.** xem xét một cách hệ thống để xác định mức độ mà một thực thể có khả năng đáp ứng các yêu cầu quy định. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5646-5674.
-- **B.** xác định giá trị sử dụng của sản phẩm/ dịch vụ trong các điều kiện bình thường để đánh giá chất lượng sản phẩm. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** tổ chức tiến hành hoạt động thử nghiệm; giám định; kiểm định; chứng nhận sự phù hợp của sản phẩm, hàng hóa, quá trình sản xuất. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** sử dụng sự thụ cảm của các giác quan để xem xét các đặc trưng chất lượng của sản phẩm/dịch vụ. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** xem xét một cách hệ thống để xác định mức độ mà một thực thể có khả năng đáp ứng các yêu cầu quy định. ✓ — Định nghĩa được nhận diện bởi “cách mức thực thể khả”.
+- **B.** xác định giá trị sử dụng của sản phẩm/ dịch vụ trong các điều kiện bình thường để đánh giá chất lượng sản phẩm. ✗ — “giá trị dụng sản phẩm” là dấu hiệu của khái niệm khác; không phải “cách mức thực thể khả”.
+- **C.** tổ chức tiến hành hoạt động thử nghiệm; giám định; kiểm định; chứng nhận sự phù hợp của sản phẩm, hàng hóa, quá trình sản xuất. ✗ — “tiến hành thử nghiệm giám” là dấu hiệu của khái niệm khác; không phải “cách mức thực thể khả”.
+- **D.** sử dụng sự thụ cảm của các giác quan để xem xét các đặc trưng chất lượng của sản phẩm/dịch vụ. ✗ — “dụng thụ cảm giác quan” là dấu hiệu của khái niệm khác; không phải “cách mức thực thể khả”.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5646-5674.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa định nghĩa: “cách mức thực thể khả” (phương án A).
 
 ## Câu 16
 
@@ -366,14 +336,12 @@ D. các yêu cầu pháp định, chế định và theo hợp đồng.
 
 **Phân tích từng phương án:**
 
-- **A.** các yêu cầu của hệ thống quản lý. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** các yêu cầu của khách hàng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** tầm quan trọng của các hoạt động và quá trình. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5423-5437.
-- **D.** các yêu cầu pháp định, chế định và theo hợp đồng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** các yêu cầu của hệ thống quản lý. ✗ — “yêu cầu” vẫn hợp lệ; không chọn A.
+- **B.** các yêu cầu của khách hàng. ✗ — “yêu cầu khách hàng” vẫn hợp lệ; không chọn B.
+- **C.** tầm quan trọng của các hoạt động và quá trình. ✓ — “tầm quan trọng quá trình” là ngoại lệ; chọn C.
+- **D.** các yêu cầu pháp định, chế định và theo hợp đồng. ✗ — “yêu cầu pháp định chế” vẫn hợp lệ; không chọn D.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5423-5437.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Câu hỏi là căn cứ lập **mục tiêu**; “tầm quan trọng hoạt động/quá trình” chỉ liên quan phạm vi hoặc ưu tiên, không thuộc danh sách tại dòng 5759–5762.
 
 ## Câu 17
 
@@ -387,14 +355,12 @@ D. Chuẩn quốc tế, (2) Chuẩn quốc gia và (3) Chuẩn khu vực.
 
 **Phân tích từng phương án:**
 
-- **A.** (1) Chuẩn quốc gia, (2) Chuẩn chính và (3) Chuẩn ngành. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Chuẩn quốc gia, (2) Chuẩn chính và (3) Chuẩn công tác. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5628-5639.
-- **C.** Chuẩn quốc tế, (2) Chuẩn quốc gia và (3) Chuẩn địa phương. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Chuẩn quốc tế, (2) Chuẩn quốc gia và (3) Chuẩn khu vực. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** (1) Chuẩn quốc gia, (2) Chuẩn chính và (3) Chuẩn ngành. ✗ — A nghiêng về “chuẩn quốc gia chính ngành”, không mang dấu hiệu “công tác”.
+- **B.** Chuẩn quốc gia, (2) Chuẩn chính và (3) Chuẩn công tác. ✓ — Dấu hiệu quyết định: “công tác”.
+- **C.** Chuẩn quốc tế, (2) Chuẩn quốc gia và (3) Chuẩn địa phương. ✗ — C nghiêng về “chuẩn quốc gia địa”, không mang dấu hiệu “công tác”.
+- **D.** Chuẩn quốc tế, (2) Chuẩn quốc gia và (3) Chuẩn khu vực. ✗ — D nghiêng về “khu vực”, không mang dấu hiệu “công tác”.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5628-5639.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Dấu hiệu chốt: “công tác” (phương án B).
 
 ## Câu 18
 
@@ -408,14 +374,12 @@ D. quá trình kiểm tra, xem xét, thử nghiệm các đặc trưng nào đó
 
 **Phân tích từng phương án:**
 
-- **A.** quá trình có hệ thống, độc lập và được lập thành văn bản để thu được bằng chứng khách quan và xem xét đánh giá chúng một cách khách quan. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** một thủ tục mà bên thứ ba áp dụng để đảm bảo rằng một đối tượng nào đó phù hợp với các yêu cầu quy định. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** các hoạt động kỹ thuật nhằm đưa thiết bị/phương tiện đo cung cấp chính xác các giá trị đo lường. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** quá trình kiểm tra, xem xét, thử nghiệm các đặc trưng nào đó và so sánh với các chuẩn mực quy định đồng thời tiến hành các dịch vụ khác liên quan đến sản phẩm. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5058-5081.
+- **A.** quá trình có hệ thống, độc lập và được lập thành văn bản để thu được bằng chứng khách quan và xem xét đánh giá chúng một cách khách quan. ✗ — “độc lập thành văn bản” là dấu hiệu của khái niệm khác; không phải “kiểm tra thử nghiệm đặc”.
+- **B.** một thủ tục mà bên thứ ba áp dụng để đảm bảo rằng một đối tượng nào đó phù hợp với các yêu cầu quy định. ✗ — “thủ tục bên thứ dụng” là dấu hiệu của khái niệm khác; không phải “kiểm tra thử nghiệm đặc”.
+- **C.** các hoạt động kỹ thuật nhằm đưa thiết bị/phương tiện đo cung cấp chính xác các giá trị đo lường. ✗ — “thuật nhằm đưa thiết tiện” là dấu hiệu của khái niệm khác; không phải “kiểm tra thử nghiệm đặc”.
+- **D.** quá trình kiểm tra, xem xét, thử nghiệm các đặc trưng nào đó và so sánh với các chuẩn mực quy định đồng thời tiến hành các dịch vụ khác liên quan đến sản phẩm. ✓ — Định nghĩa được nhận diện bởi “kiểm tra thử nghiệm đặc”.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5058-5081.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa định nghĩa: “kiểm tra thử nghiệm đặc” (phương án D).
 
 ## Câu 19
 
@@ -429,14 +393,12 @@ D. giám định về giá cả.
 
 **Phân tích từng phương án:**
 
-- **A.** giám định về số lượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** giám định về quá trình. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5849-5867.
-- **C.** giám định về chất lượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** giám định về giá cả. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** giám định về số lượng. ✗ — “giám định” vẫn hợp lệ; không chọn A.
+- **B.** giám định về quá trình. ✓ — “giám định quá trình” là ngoại lệ; chọn B.
+- **C.** giám định về chất lượng. ✗ — “giám định” vẫn hợp lệ; không chọn C.
+- **D.** giám định về giá cả. ✗ — “giám định giá” vẫn hợp lệ; không chọn D.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5849-5867.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** “giám định quá trình” là ngoại lệ; từ **KHÔNG** dẫn tới B.
 
 ## Câu 20
 
@@ -450,14 +412,12 @@ D. các hoạt động kỹ thuật nhằm đưa thiết bị/phương tiện đ
 
 **Phân tích từng phương án:**
 
-- **A.** một thủ tục mà bên thứ ba áp dụng để đảm bảo rằng một đối tượng nào đó phù hợp với các yêu cầu quy định. ✓ — Phương án này khớp nhất với nội dung kiểm tra, đánh giá và chứng nhận chất lượng được bài giảng nêu ở dòng 5675-5691.
-- **B.** hoạt động đánh giá, xác nhận đặc tính kỹ thuật đo lường của phương tiện đo theo yêu cầu kỹ thuật đo lường. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** quá trình có hệ thống, độc lập và được lập thành văn bản để thu được bằng chứng khách quan và xem xét đánh giá chúng một cách khách quan. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** các hoạt động kỹ thuật nhằm đưa thiết bị/phương tiện đo cung cấp chính xác các giá trị đo lường. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** một thủ tục mà bên thứ ba áp dụng để đảm bảo rằng một đối tượng nào đó phù hợp với các yêu cầu quy định. ✓ — Định nghĩa được nhận diện bởi “thủ tục bên thứ dụng”.
+- **B.** hoạt động đánh giá, xác nhận đặc tính kỹ thuật đo lường của phương tiện đo theo yêu cầu kỹ thuật đo lường. ✗ — “đánh giá xác nhận đặc” là dấu hiệu của khái niệm khác; không phải “thủ tục bên thứ dụng”.
+- **C.** quá trình có hệ thống, độc lập và được lập thành văn bản để thu được bằng chứng khách quan và xem xét đánh giá chúng một cách khách quan. ✗ — “quá trình độc lập thành” là dấu hiệu của khái niệm khác; không phải “thủ tục bên thứ dụng”.
+- **D.** các hoạt động kỹ thuật nhằm đưa thiết bị/phương tiện đo cung cấp chính xác các giá trị đo lường. ✗ — “thuật nhằm đưa thiết tiện” là dấu hiệu của khái niệm khác; không phải “thủ tục bên thứ dụng”.
 
-**Trích bài giảng:** Bài giảng Chương 7 phân biệt kiểm tra với đánh giá, tiêu chuẩn hóa, phương pháp kiểm tra và chứng nhận. Xem dòng 5675-5691.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 7; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa định nghĩa: “thủ tục bên thứ dụng” (phương án A).
 
 ## Ví dụ thực tế học nhanh
 

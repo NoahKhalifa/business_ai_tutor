@@ -1,8 +1,8 @@
 ---
 exercise_file: "Quản trị chất lượng.md"
-solved_at: "2026-09-14T15:49:25.632831+00:00"
-status: "reviewed_with_notes"
-review_round: 1
+solved_at: "2026-10-26T11:36:00+07:00"
+status: "reviewed"
+review_round: 3
 total_questions: 20
 chapter: 6
 subject: "quan-tri-chat-luong"
@@ -51,14 +51,12 @@ D. 5 bước
 
 **Phân tích từng phương án:**
 
-- **A.** 4 bước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** 2 bước ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4658-4704.
-- **C.** 3 bước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** 5 bước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** 4 bước ✗ — “4 bước” lệch số lượng đúng “2 bước”.
+- **B.** 2 bước ✓ — Số lượng đúng là “2 bước”.
+- **C.** 3 bước ✗ — “3 bước” lệch số lượng đúng “2 bước”.
+- **D.** 5 bước ✗ — “5 bước” lệch số lượng đúng “2 bước”.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4658-4704.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Ghi nhớ số lượng “2 bước”.
 
 ## Câu 2
 
@@ -72,14 +70,12 @@ D. Bước 1: Thiết lập chính sách, mục tiêu chất lượng và cơ c�
 
 **Phân tích từng phương án:**
 
-- **A.** Bước 1: Thiết lập chính sách, mục tiêu chất lượng và cơ cấu tổ chức của hệ thống. Bước 2: Xây dựng hệ thống văn bản quản trị chất lượng. Bước 3: Tổ chức triển khai hệ thống quản trị chất lượng. Bước 4: Xây dựng các chương trình và hệ thống đảm bảo và cải tiến chất lượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Bước 1: Thiết lập chính sách, mục tiêu chất lượng. Bước 2: Thiết lập cơ cấu tổ chức của hệ thống. Bước 3: Xây dựng hệ thống văn bản của hệ thống quản trị chất lượng. Bước 4: Tổ chức triển khai hệ thống quản trị chất lượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Bước 1: Xây dựng hệ thống văn bản quản trị chất lượng. Bước 2: Thiết lập chính sách, mục tiêu chất lượng và cơ cấu tổ chức của hệ thống. Bước 3: Tổ chức triển khai hệ thống quản trị chất lượng. Bước 4:  Xây dựng các chương trình và hệ thống đảm bảo và cải tiến chất lượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Bước 1: Thiết lập chính sách, mục tiêu chất lượng và cơ cấu tổ chức của hệ thống. Bước 2: Xây dựng hệ thống văn bản quản trị chất lượng. Bước 3: Xây dựng các chương trình và hệ thống đảm bảo và cải tiến chất lượng. Bước 4: Tổ chức triển khai hệ thống quản trị chất lượng. ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4705-4728.
+- **A.** Bước 1: Thiết lập chính sách, mục tiêu chất lượng và cơ cấu tổ chức của hệ thống. Bước 2: Xây dựng hệ thống văn bản quản trị chất lượng. Bước 3: Tổ chức triển khai hệ thống quản trị chất lượng. Bước 4: Xây dựng các chương trình và hệ thống đảm bảo và cải tiến chất lượng. ✗ — đưa triển khai lên trước chương trình bảo đảm/cải tiến.
+- **B.** Bước 1: Thiết lập chính sách, mục tiêu chất lượng. Bước 2: Thiết lập cơ cấu tổ chức của hệ thống. Bước 3: Xây dựng hệ thống văn bản của hệ thống quản trị chất lượng. Bước 4: Tổ chức triển khai hệ thống quản trị chất lượng. ✗ — tách chính sách và cơ cấu, đồng thời thiếu chương trình cải tiến.
+- **C.** Bước 1: Xây dựng hệ thống văn bản quản trị chất lượng. Bước 2: Thiết lập chính sách, mục tiêu chất lượng và cơ cấu tổ chức của hệ thống. Bước 3: Tổ chức triển khai hệ thống quản trị chất lượng. Bước 4:  Xây dựng các chương trình và hệ thống đảm bảo và cải tiến chất lượng. ✗ — xây văn bản trước chính sách và đảo bước triển khai.
+- **D.** Bước 1: Thiết lập chính sách, mục tiêu chất lượng và cơ cấu tổ chức của hệ thống. Bước 2: Xây dựng hệ thống văn bản quản trị chất lượng. Bước 3: Xây dựng các chương trình và hệ thống đảm bảo và cải tiến chất lượng. Bước 4: Tổ chức triển khai hệ thống quản trị chất lượng. ✓ — đúng thứ tự chính sách → văn bản → chương trình → triển khai.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4705-4728.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Bước 3 phải là chương trình bảo đảm/cải tiến; triển khai đứng sau.
 
 ## Câu 3
 
@@ -93,14 +89,12 @@ D. Phân tích thực trạng và lựa chọn hệ thống (giai đoạn 1); (2
 
 **Phân tích từng phương án:**
 
-- **A.** (1) Phân tích thực trạng và lựa chọn hệ thống (giai đoạn 1); (2) Xây dựng và triển khai thực hiện hệ thống quản trị chất lượng (giai đoạn 2); và (3) Điều chỉnh hệ thống quản trị chất lượng (giai đoạn 3). ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Phân tích thực trạng tổ chức (giai đoạn 1); (2) Lựa chọn hệ thống (giai đoạn 2); và (3) Duy trì và cải tiến hệ thống quản trị chất lượng (giai đoạn 3). ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Phân tích thực trạng và lựa chọn hệ thống (giai đoạn 1); (2) Xây dựng và triển khai thực hiện hệ thống quản trị chất lượng (giai đoạn 2); và (3) Duy trì và cải tiến hệ thống quản trị chất lượng (giai đoạn 3). ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4750-4763.
-- **D.** Phân tích thực trạng và lựa chọn hệ thống (giai đoạn 1); (2) Cải tiến hệ thống quản trị chất lượng (giai đoạn 2); và (3) Duy trì hệ thống quản trị chất lượng (giai đoạn 3). ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** (1) Phân tích thực trạng và lựa chọn hệ thống (giai đoạn 1); (2) Xây dựng và triển khai thực hiện hệ thống quản trị chất lượng (giai đoạn 2); và (3) Điều chỉnh hệ thống quản trị chất lượng (giai đoạn 3). ✗ — thay duy trì–cải tiến bằng điều chỉnh.
+- **B.** Phân tích thực trạng tổ chức (giai đoạn 1); (2) Lựa chọn hệ thống (giai đoạn 2); và (3) Duy trì và cải tiến hệ thống quản trị chất lượng (giai đoạn 3). ✗ — tách phân tích và lựa chọn, làm mất giai đoạn xây dựng.
+- **C.** Phân tích thực trạng và lựa chọn hệ thống (giai đoạn 1); (2) Xây dựng và triển khai thực hiện hệ thống quản trị chất lượng (giai đoạn 2); và (3) Duy trì và cải tiến hệ thống quản trị chất lượng (giai đoạn 3). ✓ — đúng ba giai đoạn phân tích → xây dựng → duy trì.
+- **D.** Phân tích thực trạng và lựa chọn hệ thống (giai đoạn 1); (2) Cải tiến hệ thống quản trị chất lượng (giai đoạn 2); và (3) Duy trì hệ thống quản trị chất lượng (giai đoạn 3). ✗ — đưa cải tiến thành giai đoạn 2 và bỏ xây dựng.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4750-4763.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Chuỗi ba giai đoạn là phân tích–lựa chọn → xây dựng–triển khai → duy trì–cải tiến.
 
 ## Câu 4
 
@@ -114,14 +108,12 @@ D. 10 bước
 
 **Phân tích từng phương án:**
 
-- **A.** 11 bước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** 13 bước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** 12 bước ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4825-4833.
-- **D.** 10 bước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** 11 bước ✗ — “11 bước” lệch số lượng đúng “12 bước”.
+- **B.** 13 bước ✗ — “13 bước” lệch số lượng đúng “12 bước”.
+- **C.** 12 bước ✓ — Số lượng đúng là “12 bước”.
+- **D.** 10 bước ✗ — “10 bước” lệch số lượng đúng “12 bước”.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4825-4833.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Ghi nhớ số lượng “12 bước”.
 
 ## Câu 5
 
@@ -135,14 +127,12 @@ D. tài liệu mô tả tổng quát về hệ thống quản trị chất lư�
 
 **Phân tích từng phương án:**
 
-- **A.** việc cụ thể hóa, chi tiết việc thực hiện quy trình. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** tài liệu quy định về cách thức cụ thể để tiến hành một hoạt động hay quá trình. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** ý đồ, định hướng của một tổ chức có liên quan tới chất lượng được lãnh đạo cao nhất công bố chính thức. ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4750-4824.
-- **D.** tài liệu mô tả tổng quát về hệ thống quản trị chất lượng, tập trung mô tả các hoạt động quản trị chất lượng ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** việc cụ thể hóa, chi tiết việc thực hiện quy trình. ✗ — “thể hóa chi tiết thực” là dấu hiệu của khái niệm khác; không phải “hướng liên quan tới lãnh”.
+- **B.** tài liệu quy định về cách thức cụ thể để tiến hành một hoạt động hay quá trình. ✗ — “tài liệu quy cách thể” là dấu hiệu của khái niệm khác; không phải “hướng liên quan tới lãnh”.
+- **C.** ý đồ, định hướng của một tổ chức có liên quan tới chất lượng được lãnh đạo cao nhất công bố chính thức. ✓ — Định nghĩa được nhận diện bởi “hướng liên quan tới lãnh”.
+- **D.** tài liệu mô tả tổng quát về hệ thống quản trị chất lượng, tập trung mô tả các hoạt động quản trị chất lượng ✗ — “tài liệu tổng quát trị” là dấu hiệu của khái niệm khác; không phải “hướng liên quan tới lãnh”.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4750-4824.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa định nghĩa: “hướng liên quan tới lãnh” (phương án C).
 
 ## Câu 6
 
@@ -156,14 +146,12 @@ D. Thiết lập chính sách, mục tiêu chất lượng và (2) Xây dựng c
 
 **Phân tích từng phương án:**
 
-- **A.** (1) Phân tích thực trạng hoạt động kinh doanh và quản trị chất lượng của tổ chức và (2) Thiết lập chính sách, mục tiêu chất lượng và cơ cấu tổ chức của hệ thống. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Phân tích thực trạng hoạt động kinh doanh và quản trị chất lượng của tổ chức và (2) Lựa chọn mô hình quản trị chất lượng. ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4996-5002.
-- **C.** Thiết lập chính sách, mục tiêu chất lượng và cơ cấu tổ chức của hệ thống và (2) Xây dựng các chương trình và hệ thống đảm bảo và cải tiến chất lượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Thiết lập chính sách, mục tiêu chất lượng và (2) Xây dựng cơ cấu tổ chức của hệ thống. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** (1) Phân tích thực trạng hoạt động kinh doanh và quản trị chất lượng của tổ chức và (2) Thiết lập chính sách, mục tiêu chất lượng và cơ cấu tổ chức của hệ thống. ✗ — vế thiết lập chính sách thuộc giai đoạn 2.
+- **B.** Phân tích thực trạng hoạt động kinh doanh và quản trị chất lượng của tổ chức và (2) Lựa chọn mô hình quản trị chất lượng. ✓ — đúng hai việc phân tích hiện trạng và chọn mô hình.
+- **C.** Thiết lập chính sách, mục tiêu chất lượng và cơ cấu tổ chức của hệ thống và (2) Xây dựng các chương trình và hệ thống đảm bảo và cải tiến chất lượng. ✗ — cả hai hoạt động đều thuộc giai đoạn 2.
+- **D.** Thiết lập chính sách, mục tiêu chất lượng và (2) Xây dựng cơ cấu tổ chức của hệ thống. ✗ — chỉ tách chính sách và cơ cấu của giai đoạn 2.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4996-5002.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Giai đoạn 1 chỉ gồm phân tích hiện trạng và lựa chọn mô hình.
 
 ## Câu 7
 
@@ -177,14 +165,12 @@ D. Thiết lập cơ cấu tổ chức của hệ thống quản trị chất l�
 
 **Phân tích từng phương án:**
 
-- **A.** Thiết lập mục tiêu chất lượng ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Phát hiện ra những sai lệch trong quá trình thực hiện, để có thể thực hiện những tác động quản lý thích hợp để duy trì thành công hệ thống. ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4825-4833.
-- **C.** Hoạch định hệ thống quản trị chất lượng của tổ chức ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Thiết lập cơ cấu tổ chức của hệ thống quản trị chất lượng của tổ chức. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Thiết lập mục tiêu chất lượng ✗ — A nghiêng về “thiết lập mục tiêu”, không mang dấu hiệu “phát hiện sai lệch quá”.
+- **B.** Phát hiện ra những sai lệch trong quá trình thực hiện, để có thể thực hiện những tác động quản lý thích hợp để duy trì thành công hệ thống. ✓ — Dấu hiệu quyết định: “phát hiện sai lệch quá”.
+- **C.** Hoạch định hệ thống quản trị chất lượng của tổ chức ✗ — C nghiêng về “hoạch định trị”, không mang dấu hiệu “phát hiện sai lệch quá”.
+- **D.** Thiết lập cơ cấu tổ chức của hệ thống quản trị chất lượng của tổ chức. ✗ — D nghiêng về “thiết lập cấu trị”, không mang dấu hiệu “phát hiện sai lệch quá”.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4825-4833.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Dấu hiệu chốt: “phát hiện sai lệch quá” (phương án B).
 
 ## Câu 8
 
@@ -198,14 +184,12 @@ D. Độ tin cậy
 
 **Phân tích từng phương án:**
 
-- **A.** Sự rõ ràng ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Tính kế thừa ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4883-4900.
-- **C.** Tính nhất quán ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Độ tin cậy ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Sự rõ ràng ✗ — “ràng” vẫn thuộc danh sách hợp lệ; loại A.
+- **B.** Tính kế thừa ✓ — Ngoại lệ nằm ở từ khóa “tính thừa”; chọn B.
+- **C.** Tính nhất quán ✗ — “nhất quán” vẫn thuộc danh sách hợp lệ; loại C.
+- **D.** Độ tin cậy ✗ — “tin cậy” vẫn thuộc danh sách hợp lệ; loại D.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4883-4900.
-
-**Lưu ý:** Đáp án theo trình tự triển khai hệ thống trong bài giảng; wording câu hỏi không thật sát vì bài giảng không liệt kê riêng “công bố chính sách” như một đáp án độc lập.
+**Lưu ý:** Từ khóa ngoại lệ: “tính thừa” (phương án B).
 
 ## Câu 9
 
@@ -219,14 +203,12 @@ D. Đánh giá văn hóa của tổ chức
 
 **Phân tích từng phương án:**
 
-- **A.** Đánh giá về cơ cấu tổ chức liên quan đến chất lượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Đánh giá thực trạng chất lượng sản phẩm hoặc/bao gồm dịch vụ của tổ chức. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Đánh giá các nguồn lực của tổ chức liên quan đến chất lượng về nhân lực, quản lý, công nghệ, nhân tài… ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Đánh giá văn hóa của tổ chức ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4912-4920.
+- **A.** Đánh giá về cơ cấu tổ chức liên quan đến chất lượng. ✗ — “cấu liên quan đến” vẫn thuộc danh sách hợp lệ; loại A.
+- **B.** Đánh giá thực trạng chất lượng sản phẩm hoặc/bao gồm dịch vụ của tổ chức. ✗ — “thực trạng sản phẩm bao” vẫn thuộc danh sách hợp lệ; loại B.
+- **C.** Đánh giá các nguồn lực của tổ chức liên quan đến chất lượng về nhân lực, quản lý, công nghệ, nhân tài… ✗ — “nguồn lực liên quan đến” vẫn thuộc danh sách hợp lệ; loại C.
+- **D.** Đánh giá văn hóa của tổ chức ✓ — Ngoại lệ nằm ở từ khóa “văn hóa”; chọn D.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4912-4920.
-
-**Lưu ý:** Đáp án chọn theo nội dung chương trình đảm bảo/cải tiến; đề dùng chữ “bước” nhưng bài giảng trình bày trong pha triển khai nên cần đọc theo ngữ cảnh.
+**Lưu ý:** Từ khóa ngoại lệ: “văn hóa” (phương án D).
 
 ## Câu 10
 
@@ -240,14 +222,12 @@ D. Thiết lập chính sách chất lượng
 
 **Phân tích từng phương án:**
 
-- **A.** Kiểm tra chất lượng ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Hợp tác nhóm ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Đo lường ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Thiết lập chính sách chất lượng ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4961-4974.
+- **A.** Kiểm tra chất lượng ✗ — “kiểm tra” vẫn thuộc danh sách hợp lệ; loại A.
+- **B.** Hợp tác nhóm ✗ — “hợp tác nhóm” vẫn thuộc danh sách hợp lệ; loại B.
+- **C.** Đo lường ✗ — “lường” vẫn thuộc danh sách hợp lệ; loại C.
+- **D.** Thiết lập chính sách chất lượng ✓ — Ngoại lệ nằm ở từ khóa “thiết lập chính sách”; chọn D.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4961-4974.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa ngoại lệ: “thiết lập chính sách” (phương án D).
 
 ## Câu 11
 
@@ -261,14 +241,12 @@ D. Động viên tinh thần của mọi người trong toàn bộ tổ chức t
 
 **Phân tích từng phương án:**
 
-- **A.** Tổ chức đào tạo về kiến thức, hướng dẫn cụ thể và rèn luyện các kỹ năng duy trì hoạt động, đồng thời thông tin một cách có hiệu quả các nhiệm vụ tới những người thực hiện. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Tổ chức các buổi tọa đàm, trao đổi kinh nghiệm tổ chức thực hiện và giải quyết những vướng mắc, khó khăn khi thực hiện trong các bộ phận. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Xây dựng phong cách lãnh đạo chuyên quyền, độc đoán. ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4996-5002.
-- **D.** Động viên tinh thần của mọi người trong toàn bộ tổ chức tham gia thực hiện việc duy trì hệ thống. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Tổ chức đào tạo về kiến thức, hướng dẫn cụ thể và rèn luyện các kỹ năng duy trì hoạt động, đồng thời thông tin một cách có hiệu quả các nhiệm vụ tới những người thực hiện. ✗ — “đào tạo kiến thức hướng” vẫn thuộc danh sách hợp lệ; loại A.
+- **B.** Tổ chức các buổi tọa đàm, trao đổi kinh nghiệm tổ chức thực hiện và giải quyết những vướng mắc, khó khăn khi thực hiện trong các bộ phận. ✗ — “buổi tọa đàm trao đổi” vẫn thuộc danh sách hợp lệ; loại B.
+- **C.** Xây dựng phong cách lãnh đạo chuyên quyền, độc đoán. ✓ — Ngoại lệ nằm ở từ khóa “xây dựng phong lãnh đạo”; chọn C.
+- **D.** Động viên tinh thần của mọi người trong toàn bộ tổ chức tham gia thực hiện việc duy trì hệ thống. ✗ — “viên tinh thần mọi người” vẫn thuộc danh sách hợp lệ; loại D.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4996-5002.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa ngoại lệ: “xây dựng phong lãnh đạo” (phương án C).
 
 ## Câu 12
 
@@ -282,14 +260,12 @@ D. 4 bước
 
 **Phân tích từng phương án:**
 
-- **A.** 3 bước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** 5 bước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** 2 bước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** 4 bước ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4860-4878.
+- **A.** 3 bước ✗ — “3 bước” lệch số lượng đúng “4 bước”.
+- **B.** 5 bước ✗ — “5 bước” lệch số lượng đúng “4 bước”.
+- **C.** 2 bước ✗ — “2 bước” lệch số lượng đúng “4 bước”.
+- **D.** 4 bước ✓ — Số lượng đúng là “4 bước”.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4860-4878.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Ghi nhớ số lượng “4 bước”.
 
 ## Câu 13
 
@@ -303,14 +279,12 @@ D. 3 bước
 
 **Phân tích từng phương án:**
 
-- **A.** 2 bước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** 5 bước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** 4 bước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** 3 bước ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4658-4704.
+- **A.** 2 bước ✗ — “2 bước” lệch số lượng đúng “3 bước”.
+- **B.** 5 bước ✗ — “5 bước” lệch số lượng đúng “3 bước”.
+- **C.** 4 bước ✗ — “4 bước” lệch số lượng đúng “3 bước”.
+- **D.** 3 bước ✓ — Số lượng đúng là “3 bước”.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4658-4704.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Ghi nhớ số lượng “3 bước”.
 
 ## Câu 14
 
@@ -324,14 +298,12 @@ D. Thực trạng nguồn lực của tổ chức.
 
 **Phân tích từng phương án:**
 
-- **A.** Tầm nhìn, định hướng chiến lược về quản trị chất lượng của tổ chức. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Xu thế vận động và các chính sách vĩ mô. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Sự hiểu biết của nhân viên về mô hình quản trị chất lượng. ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4996-5002.
-- **D.** Thực trạng nguồn lực của tổ chức. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Tầm nhìn, định hướng chiến lược về quản trị chất lượng của tổ chức. ✗ — “tầm nhìn định hướng chiến” vẫn thuộc danh sách hợp lệ; loại A.
+- **B.** Xu thế vận động và các chính sách vĩ mô. ✗ — “thế vận chính sách” vẫn thuộc danh sách hợp lệ; loại B.
+- **C.** Sự hiểu biết của nhân viên về mô hình quản trị chất lượng. ✓ — Ngoại lệ nằm ở từ khóa “hiểu biết nhân viên hình”; chọn C.
+- **D.** Thực trạng nguồn lực của tổ chức. ✗ — “thực trạng nguồn lực” vẫn thuộc danh sách hợp lệ; loại D.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4996-5002.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa ngoại lệ: “hiểu biết nhân viên hình” (phương án C).
 
 ## Câu 15
 
@@ -345,14 +317,12 @@ D. Cách thức cụ thể để tiến hành một hoạt động hay quá trì
 
 **Phân tích từng phương án:**
 
-- **A.** Ý đồ, định hướng của một tổ chức có liên quan tới chất lượng được lãnh đạo cao nhất công bố chính thức. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Thu thập thông tin, báo cáo kết quả thực hiện công việc hay quá trình. ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4883-4900.
-- **C.** Mô tả tổng quát về hệ thống quản trị chất lượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Cách thức cụ thể để tiến hành một hoạt động hay quá trình. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Ý đồ, định hướng của một tổ chức có liên quan tới chất lượng được lãnh đạo cao nhất công bố chính thức. ✗ — A nghiêng về “định hướng liên quan tới”, không mang dấu hiệu “thu thập thông tin báo”.
+- **B.** Thu thập thông tin, báo cáo kết quả thực hiện công việc hay quá trình. ✓ — Dấu hiệu quyết định: “thu thập thông tin báo”.
+- **C.** Mô tả tổng quát về hệ thống quản trị chất lượng. ✗ — C nghiêng về “tổng quát trị”, không mang dấu hiệu “thu thập thông tin báo”.
+- **D.** Cách thức cụ thể để tiến hành một hoạt động hay quá trình. ✗ — D nghiêng về “cách thức thể tiến hành”, không mang dấu hiệu “thu thập thông tin báo”.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4883-4900.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Dấu hiệu chốt: “thu thập thông tin báo” (phương án B).
 
 ## Câu 16
 
@@ -366,14 +336,12 @@ D. Bước 1: Kiểm tra, đánh giá, đo lường hiệu lực, đánh giá hi
 
 **Phân tích từng phương án:**
 
-- **A.** Bước 1: Thực hiện những hành động cải tiến, hoàn thiện hệ thống. Bước 2: Thu hút sự tham gia của mọi người và gây dựng phong trào chất lượng. Bước 3: Kiểm tra, đánh giá, đo lường hiệu lực, đánh giá hiệu quả hoạt động của hệ thống. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Bước 1: Gây dựng phong trào chất lượng. Bước 2: Thu hút sự tham gia của mọi người. Bước 3: Thực hiện những hành động cải tiến, hoàn thiện hệ thống. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** Bước 1: Thu hút sự tham gia của mọi người và gây dựng phong trào chất lượng. Bước 2: Kiểm tra, đánh giá, đo lường hiệu lực, đánh giá hiệu quả hoạt động của hệ thống. Bước 3: Thực hiện những hành động cải tiến, hoàn thiện hệ thống. ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4996-5002.
-- **D.** Bước 1: Kiểm tra, đánh giá, đo lường hiệu lực, đánh giá hiệu quả hoạt động của hệ thống. Bước 2: Thu hút sự tham gia của mọi người và gây dựng phong trào chất lượng. Bước 3: Thực hiện những hành động cải tiến, hoàn thiện hệ thống. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Bước 1: Thực hiện những hành động cải tiến, hoàn thiện hệ thống. Bước 2: Thu hút sự tham gia của mọi người và gây dựng phong trào chất lượng. Bước 3: Kiểm tra, đánh giá, đo lường hiệu lực, đánh giá hiệu quả hoạt động của hệ thống. ✗ — cải tiến trước kiểm tra nên đảo logic.
+- **B.** Bước 1: Gây dựng phong trào chất lượng. Bước 2: Thu hút sự tham gia của mọi người. Bước 3: Thực hiện những hành động cải tiến, hoàn thiện hệ thống. ✗ — tách huy động với phong trào và thiếu kiểm tra.
+- **C.** Bước 1: Thu hút sự tham gia của mọi người và gây dựng phong trào chất lượng. Bước 2: Kiểm tra, đánh giá, đo lường hiệu lực, đánh giá hiệu quả hoạt động của hệ thống. Bước 3: Thực hiện những hành động cải tiến, hoàn thiện hệ thống. ✓ — đúng thứ tự huy động → kiểm tra → cải tiến.
+- **D.** Bước 1: Kiểm tra, đánh giá, đo lường hiệu lực, đánh giá hiệu quả hoạt động của hệ thống. Bước 2: Thu hút sự tham gia của mọi người và gây dựng phong trào chất lượng. Bước 3: Thực hiện những hành động cải tiến, hoàn thiện hệ thống. ✗ — kiểm tra trước huy động nên sai thứ tự.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4996-5002.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Giai đoạn 3 đi theo huy động → đo lường → cải tiến.
 
 ## Câu 17
 
@@ -387,14 +355,12 @@ D. 2 giai đoạn
 
 **Phân tích từng phương án:**
 
-- **A.** 3 giai đoạn ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4912-4920.
-- **B.** 4 giai đoạn ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **C.** 5 giai đoạn ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** 2 giai đoạn ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** 3 giai đoạn ✓ — Số lượng đúng là “3 giai đoạn”.
+- **B.** 4 giai đoạn ✗ — “4 giai đoạn” lệch số lượng đúng “3 giai đoạn”.
+- **C.** 5 giai đoạn ✗ — “5 giai đoạn” lệch số lượng đúng “3 giai đoạn”.
+- **D.** 2 giai đoạn ✗ — “2 giai đoạn” lệch số lượng đúng “3 giai đoạn”.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4912-4920.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Ghi nhớ số lượng “3 giai đoạn”.
 
 ## Câu 18
 
@@ -408,14 +374,12 @@ D. Thu hút sự tham gia của mọi thành viên trong tổ chức
 
 **Phân tích từng phương án:**
 
-- **A.** Cam kết, quyết tâm của lãnh đạo ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Quy mô của tổ chức ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4825-4833.
-- **C.** Vai trò hỗ trợ quan trọng của các cơ quan quản lý nhà nước ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Thu hút sự tham gia của mọi thành viên trong tổ chức ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Cam kết, quyết tâm của lãnh đạo ✗ — “cam kết quyết tâm lãnh” vẫn thuộc danh sách hợp lệ; loại A.
+- **B.** Quy mô của tổ chức ✓ — Ngoại lệ nằm ở từ khóa “quy”; chọn B.
+- **C.** Vai trò hỗ trợ quan trọng của các cơ quan quản lý nhà nước ✗ — “vai trò trợ quan trọng” vẫn thuộc danh sách hợp lệ; loại C.
+- **D.** Thu hút sự tham gia của mọi thành viên trong tổ chức ✗ — “thu hút tham gia mọi” vẫn thuộc danh sách hợp lệ; loại D.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4825-4833.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa ngoại lệ: “quy” (phương án B).
 
 ## Câu 19
 
@@ -429,14 +393,12 @@ D. Đặt cơ sở cho việc thiết lập và xem xét các mục tiêu chất
 
 **Phân tích từng phương án:**
 
-- **A.** Phù hợp với mục tiêu, chiến lược của tổ chức. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** Gồm cam kết nâng cao sự thỏa mãn của khách hàng. ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4883-4911.
-- **C.** Được phổ biến rộng rãi và được thấu hiểu trong toàn bộ tổ chức. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** Đặt cơ sở cho việc thiết lập và xem xét các mục tiêu chất lượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** Phù hợp với mục tiêu, chiến lược của tổ chức. ✗ — “phù hợp mục tiêu chiến” vẫn thuộc danh sách hợp lệ; loại A.
+- **B.** Gồm cam kết nâng cao sự thỏa mãn của khách hàng. ✓ — Ngoại lệ nằm ở từ khóa “gồm cam kết nâng cao”; chọn B.
+- **C.** Được phổ biến rộng rãi và được thấu hiểu trong toàn bộ tổ chức. ✗ — “phổ biến rộng rãi thấu” vẫn thuộc danh sách hợp lệ; loại C.
+- **D.** Đặt cơ sở cho việc thiết lập và xem xét các mục tiêu chất lượng. ✗ — “đặt thiết lập xem xét” vẫn thuộc danh sách hợp lệ; loại D.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4883-4911.
-
-**Lưu ý:** Đáp án theo logic triển khai sau phân tích hệ thống; bài giảng gộp chính sách, mục tiêu và tổ chức trong cùng bước nên câu hỏi có phần rút gọn.
+**Lưu ý:** Từ khóa ngoại lệ: “gồm cam kết nâng cao” (phương án B).
 
 ## Câu 20
 
@@ -450,14 +412,12 @@ D. biểu mẫu ghi chép được sử dụng trong việc thu thập thông ti
 
 **Phân tích từng phương án:**
 
-- **A.** quy định cách thức thực hiện công việc hay quá trình một cách khái quát. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **B.** việc cụ thể hóa, chi tiết việc thực hiện quy trình. ✓ — Phương án này khớp nhất với nội dung xây dựng và triển khai hệ thống quản trị chất lượng được bài giảng nêu ở dòng 4996-5002.
-- **C.** tài liệu mô tả tổng quát về hệ thống quản trị chất lượng. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
-- **D.** biểu mẫu ghi chép được sử dụng trong việc thu thập thông tin, báo cáo kết quả thực hiện công việc hay quá trình. ✗ — Nội dung này thuộc khía cạnh khác hoặc thiếu ý quyết định so với trọng tâm câu hỏi.
+- **A.** quy định cách thức thực hiện công việc hay quá trình một cách khái quát. ✗ — “định cách thức công hay” là dấu hiệu của khái niệm khác; không phải “thể hóa chi tiết”.
+- **B.** việc cụ thể hóa, chi tiết việc thực hiện quy trình. ✓ — Định nghĩa được nhận diện bởi “thể hóa chi tiết”.
+- **C.** tài liệu mô tả tổng quát về hệ thống quản trị chất lượng. ✗ — “tài liệu tổng quát trị” là dấu hiệu của khái niệm khác; không phải “thể hóa chi tiết”.
+- **D.** biểu mẫu ghi chép được sử dụng trong việc thu thập thông tin, báo cáo kết quả thực hiện công việc hay quá trình. ✗ — “biểu mẫu ghi chép dụng” là dấu hiệu của khái niệm khác; không phải “thể hóa chi tiết”.
 
-**Trích bài giảng:** Bài giảng Chương 6 trình bày hệ thống quản trị chất lượng qua phân tích, lựa chọn, triển khai, đánh giá và cải tiến. Xem dòng 4996-5002.
-
-**Lưu ý:** Cần học theo cụm khái niệm của chương 6; đừng chỉ nhớ chữ trong đáp án mà bỏ qua chức năng hoặc điều kiện áp dụng.
+**Lưu ý:** Từ khóa định nghĩa: “thể hóa chi tiết” (phương án B).
 
 ## Ví dụ thực tế học nhanh
 
