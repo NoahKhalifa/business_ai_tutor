@@ -10,7 +10,50 @@
 > - **KHÔNG xóa mục `pending` mà chưa làm.** Nếu không định làm nữa → mark `❌ Bỏ qua` + lý do.
 > - Cập nhật `Cập nhật lần cuối:` ở đầu file mỗi khi thay đổi.
 
-**Cập nhật lần cuối:** 2026-10-26 (rewrite và review vòng 3 solution Chương 5-8 Quản trị chất lượng)
+**Cập nhật lần cuối:** 2026-11-15 (đã đóng T-20261115-01: Quản trị sản xuất có lecture MD + summary + đề MD; sẵn sàng giải)
+
+---
+
+## 📦 Ưu tiên CAO — Quản trị sản xuất: chưa có đề bài và bài giảng
+
+- **[T-20261115-01]** — ✅ ĐÃ XONG — **Ưu tiên**: CAO
+  - **Mô tả**: User yêu cầu giải bài tập môn Quản trị sản xuất, nhưng thư mục môn hiện chỉ có `metadata.yaml` và các file `.gitkeep`; chưa có PDF/MD bài giảng hoặc đề bài.
+  - **Hành động cụ thể**:
+    1. ✅ Đã có đề bài MD ở `subjects/Quản trị sản xuất/exercises/md/Quản trị sản xuất ( Luyện tập trắc nhiệm).md` (~140 câu × 7 chương).
+    2. ✅ Đã convert 2 PDF bài giảng sang MD bằng `tools/pdf_extract`:
+       - `lectures/md/TXCEMG4211_QTSX_Baigiangtext.md` (41 trang, 19 cờ OCR)
+       - `lectures/md/TXCEMG4211_QTSX_TLTK.md` (1 trang, tài liệu tham khảo)
+    3. ✅ Đã tạo summary `lectures/md/TXCEMG4211_QTSX_Baigiangtext_summary.md` (đủ 9 chương, có công thức + định nghĩa + dòng tham chiếu).
+    4. ⏳ Bước tiếp theo: chạy pipeline solution → example → extension → review.
+  - **File liên quan**:
+    - `subjects/Quản trị sản xuất/exercises/md/Quản trị sản xuất ( Luyện tập trắc nhiệm).md`
+    - `subjects/Quản trị sản xuất/lectures/md/TXCEMG4211_QTSX_Baigiangtext.md`
+    - `subjects/Quản trị sản xuất/lectures/md/TXCEMG4211_QTSX_Baigiangtext_summary.md`
+
+---
+
+## ⚠️ Ưu tiên TRUNG BÌNH — Quản trị thương hiệu 1: xác nhận 2 câu lỗi nguồn
+
+- **[T-20261115-02]** — pending — **Ưu tiên**: TRUNG BÌNH
+  - **Mô tả**: Hai câu trong ngân hàng trắc nghiệm không có phương án khớp hoàn toàn với giáo trình.
+  - **Hành động cụ thể**:
+    1. Xin đáp án chính thức của giảng viên cho Chương 3, Câu 6; giáo trình dòng 3020-3025 xếp cả bốn lựa chọn vào hệ thống nhận diện động.
+    2. Xin đáp án chính thức của giảng viên cho Chương 4, Câu 14; các lựa chọn 3/4/5/6 không được phần dẫn chiếu Điều 213 trong giáo trình chứng minh.
+    3. Khi có đáp án chính thức, cập nhật solution và review tương ứng.
+  - **File liên quan**:
+    - `subjects/Quản trị thương hiệu 1/solutions/quan-tri-thuong-hieu-1-luyen-tap-trac-nghiem_solution.md`
+    - `subjects/Quản trị thương hiệu 1/solutions/quan-tri-thuong-hieu-1-luyen-tap-trac-nghiem_review.md`
+
+---
+
+## ⚠️ Ưu tiên TRUNG BÌNH — Quản trị rủi ro: xác nhận câu phân loại tài sản
+
+- **[T-20261115-03]** — pending — **Ưu tiên**: TRUNG BÌNH
+  - **Mô tả**: Chương 5, Câu 34 có hai phương án đều không thuộc tài sản cố định hữu hình.
+  - **Hành động cụ thể**: Xin đáp án chính thức của giảng viên; sau đó cập nhật solution và review. B là khoản đầu tư tài chính, D là tài sản lưu động.
+  - **File liên quan**:
+    - `subjects/Quản trị rủi ro/solutions/quan-tri-rui-ro-luyen-tap-trac-nghiem_solution.md`
+    - `subjects/Quản trị rủi ro/solutions/quan-tri-rui-ro-luyen-tap-trac-nghiem_review.md`
 
 ---
 
