@@ -1,4 +1,4 @@
----
+
 exercise_file: "Quản trị sản xuất ( Luyện tập trắc nhiệm).md"
 solved_at: "2026-11-15T08:00:00Z"
 status: "draft"
@@ -6,7 +6,7 @@ review_round: 0
 total_questions: 140
 chapters: 7
 subject: "quan-tri-san-xuat"
----
+
 
 # Lời giải trắc nghiệm Quản trị sản xuất (TXCEMG4211)
 
